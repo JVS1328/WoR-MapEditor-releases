@@ -1,4 +1,2 @@
-- Spawns: pick the unit (infantry, artillery, cavalry) and the kind (base, forward, staging) before adding a spawn in the Gameplay tool or from the right-click menu. A spawn's panel now lets you change its team, unit and kind too.
-- Adding a gun no longer leaves a stray limber and caisson in every other Skirmish area and game mode: the pair behind a new gun now belongs to the gun's area only. Pairs placed with an older version still show everywhere: delete them and add the gun again.
-- The map now shows only the current area's stock limbers and caissons, not every area's at once (Show > Every layer still shows them all).
-- Copy and paste guns, spawns and flags: Ctrl+C, then Ctrl+V pastes them under the mouse into the area you are editing, on the 2D map and in the game view. Guns also paste onto other maps. Ctrl+D on an item from another area puts the copy in the current area.
+- Horse teams: tick "Hitch horses to the limbers" (Gameplay panel, or Guns & pieces in the game view) and a new gun comes with four harnessed artillery horses in front of its limber and in front of the caisson's limber. One undo removes the gun and everything it brought. The horses stand still (the game has no way to hitch them to a gun); not yet tested in game.
+- Game view (G or the button) now opens where your mouse last was on the 2D map.
