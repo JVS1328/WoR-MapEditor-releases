@@ -1,1 +1,4 @@
-- Satellite shows the corn and wheat fields: the crops the game grows on its field ground are drawn from above like everything else, instead of the fields showing as bare dirt.
+- Object list in the game view: Building > Selection, with nothing selected, lists the objects you placed (nearest first). Type to search every object by name; click one to select it. Handy for huge or buried pieces you can't click.
+- Raise and Lower brushes have a Depth limit: one stroke never goes deeper (or higher) than that from where the ground was, so trenches keep an even depth down a slope.
+- Wall slope for Raise and Lower: shallow, sloped sides instead of straight walls (90 degrees = straight).
+- Fixed: switching maps could show one map's objects on another map's ground (Harpers Ferry objects on Antietam terrain).
