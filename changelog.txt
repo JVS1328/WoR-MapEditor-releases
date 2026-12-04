@@ -1,3 +1,2 @@
-- Guns on platforms: a cannon placed or moved onto a platform, earthwork or rock in the game view now rests on top of it (trees and crops are ignored). Its up arrow and "Height above ground" in Selection raise it by hand. The terrain is left alone, and Build puts the gun at that height.
-- New Terrain tool, Level area (2D map and game view): draw an outline the way you draw a lake, and the ground inside goes to one height, either the ground at your first point or a height you type. The edge slopes back to the ground around it. Handy for big floors, gun platforms and parade grounds. Ctrl+Z undoes it.
-- My kits: select objects (for example a group of walls and embankments), then Selection > Save as my kit, and give it a name and a folder. Place > My kits lists them by folder, on any map, ready to place again. You can delete them there too.
+- Fixed: saving failed ("Cannot read properties of undefined (reading 'lift')") on maps with a gun or piece you added.
+- Game look: smoother edges on trees, grass, fences and roofs. The finished picture is now anti-aliased after the tone map, as the game does.
