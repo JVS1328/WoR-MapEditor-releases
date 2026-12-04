@@ -1,2 +1,1 @@
-- The game view now looks like the game: its fog, exposure, bloom and colour curve are taken from War of Rights' own shaders and follow each map's time of day (hazy distance, pale sky, warm sunlight). The "game look" button in the game view's top-left panel turns it off if your PC needs the speed.
-- Sharper edges in the game view (4x anti-aliasing with the game look on).
+- Fixed: moving a battle's in-game map frame showed the old land with your edits drawn on it. Build now redraws the picture for the new frame from the game's own map drawings, then adds your edits. Land the game never drew at that zoom is drawn from scratch in the game's style. The In-game maps dialog marks these pictures "frame moved: redrawn".
