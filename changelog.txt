@@ -1,2 +1,2 @@
-- Fixed: saving failed ("Cannot read properties of undefined (reading 'lift')") on maps with a gun or piece you added.
-- Game look: smoother edges on trees, grass, fences and roofs. The finished picture is now anti-aliased after the tone map, as the game does.
+- Fixed: in the 3D view, grass on steep banks (road cuts, creek sides) stood straight up and hung in the air. It now lies along the slope as it does in the game.
+- Fixed: Place > Props and Buildings stopped after 250 models, so pieces such as the sand embankments and the dirt berms (landslide) only showed up when searched. Every category now lists all its models.
