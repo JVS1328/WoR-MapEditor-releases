@@ -1,1 +1,2 @@
-- Much faster in-game map drawing: New map from two maps went from about 20 minutes to 2 (Drill Camp with Antietam's modes), and New map from a real place / blank map finish their in-game maps several times sooner.
+- Fixed: the game view showed old ground after you sculpted or levelled on the 2D map (until a brush touched the spot again). It now redraws the changed ground when it opens.
+- Area settings > Areas of <mode>: Remove this area, or Keep only this area. A new map takes every area of the map it came from (South Mountain's whole Skirmish rotation); this takes the ones you don't want out of the mode's rotation, with what they hold (spawns, flags, boundaries). Ctrl+Z undoes; the in-game maps follow at Build.
