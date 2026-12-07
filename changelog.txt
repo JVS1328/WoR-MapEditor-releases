@@ -1,7 +1,2 @@
-- Guns, limbers and caissons are no longer drawn in team colours on the 2D map: a gun belongs to no team (a CSA Napoleon is crewed by either side).
-- Terrain > Level area: new "Raise or lower it". Draw an outline and the ground inside keeps its shape (hills, cuts, earlier areas) while you drag it up or down; drag sideways (or the Edge value) to blend it into the ground around it. Stays editable in Edit, like a Level area.
-- Game view scale handles pull only their own side, Tiny Glade style: the opposite side stays put and the grabbed side follows the mouse.
-- 2D map (and satellite): one selected object shows red and blue side handles; drag one to stretch that side only. Ctrl+Z undoes.
-- Game view: Save as my kit asks for the name and picks the folder from a list (your folders, no folder, or a new one).
-- Game view: fixed a black square ringed by black dots on some graphics cards (one bad pixel spread by the glow).
-- In-game maps: new woods get full stock tree symbols at the stock spacing (they came out as a few small marks on real-world maps); painting woodland, moss or leaves under woods no longer erases their trees; trees placed one by one now count too.
+- Terrain > Ground (2D map and game view): new Mix. Paints several ground types in irregular patches like the stock ground instead of one flat type. Alt+click a stock field to copy the mix of types under the brush, or click types to add or drop them; Patches sets the patch size.
+- The ground type list now highlights the picked type, and long names wrap instead of overlapping.
