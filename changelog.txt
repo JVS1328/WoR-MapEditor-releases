@@ -1,2 +1,2 @@
-- Terrain > Ground (2D map and game view): new Mix. Paints several ground types in irregular patches like the stock ground instead of one flat type. Alt+click a stock field to copy the mix of types under the brush, or click types to add or drop them; Patches sets the patch size.
-- The ground type list now highlights the picked type, and long names wrap instead of overlapping.
+- Terrain > Ground > Mix: each mixed type now has its own slider to set its share of the mix. Dragging one rescales the others so they always add up to 100%.
+- Long ground type names no longer overlap the percentage in Mix.
