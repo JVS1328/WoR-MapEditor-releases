@@ -1,1 +1,1 @@
-- Fixed: picking a model to place (the kitchen table and other props) sometimes showed no preview to place. The preview now loads as soon as you pick it, ahead of the map's objects still loading in, and if a model can't be shown the bar at the top left says why instead of nothing happening.
+- 2D map: resize objects. One selected: a Size field. Several: Smaller / Bigger buttons. Or press - and = (Shift for 1% steps); each object resizes about its own centre, a group as one. While placing, - and = size the preview and what you place. Ctrl+Z undoes.
