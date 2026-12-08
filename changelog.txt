@@ -1,2 +1,1 @@
-- Fixed "Error: KeyError 'src'" when saving or building a map with a kit saved on another map (doors from Antietam or South Mountain buildings, for example). A door the map doesn't have is now copied from a map that has it, so it still opens in game.
-- Placing a kit keeps its shape: the furniture and props inside a building stay on its floor instead of each one moving to the ground height under it.
+- Terrain > Smooth is much stronger: it now evens out the ground over an area that grows with Strength and brush size, so at full strength it flattens out whole bumps and ridges instead of just softening them. Strength above 1 now makes a difference.
