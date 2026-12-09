@@ -1,1 +1,4 @@
-- Terrain > Smooth is much stronger: it now evens out the ground over an area that grows with Strength and brush size, so at full strength it flattens out whole bumps and ridges instead of just softening them. Strength above 1 now makes a difference.
+- Maps with a compass bias (like Antietam) are now drawn turned the way the in-game map faces, so north matches what players see. Labels stay upright. Turn it off under Show if you prefer the map square to the grid.
+- The in-game map frame is now an adjustable frame: drag the yellow handle on its top edge to move it, or a corner to resize it. It keeps its angle and stays square, so no more typing corner numbers on turned maps.
+- Kits and grouped objects stay together on slopes: moving, duplicating or pasting a group raises or lowers it as one, so a caisson's wheels stay on its axle and an embankment's logs stay on the embankment.
+- Team: GitHub's newer "fine-grained" tokens (github_pat_...) can't open someone else's team repo or see invites, which gave "Resource not accessible by personal access token (403)". The editor now says so at sign-in; use the "make one here" link for a classic token instead.
