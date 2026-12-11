@@ -1,3 +1,2 @@
-- Level areas can now be moved and reshaped, in the map and in the game view. In Terrain > Level area > Edit, pick an area, then drag the yellow handle in its middle (or Alt+drag inside it) to move it, drag a corner point to reshape it, double-click an edge to add a point, or right-click a point to remove it. The ground follows: the old spot goes back to how it was, and a cut drawn inside a mound keeps its depth when the mound moves. Ctrl+Z undoes each change.
-- Export as .zip now includes the new maps you've made, even ones switched off for Install and Push, so a map like a custom fort can be shared.
-- Fixed errors on maps drawn turned (like Antietam) while the game view was open, which could also stop Ctrl+Z from finishing there.
+- Export one map on its own: Build menu > "Export <map> as .zip to share" zips only the map you have open, not every map you've edited. A new map you made comes with its entry in the admin menu's map list. "Export all edited maps as .zip" still does the lot.
+- On maps drawn turned (like Antietam), the spawn and capture-point icons now stay upright instead of tilting with the map.
