@@ -1,2 +1,6 @@
-- Export one map on its own: Build menu > "Export <map> as .zip to share" zips only the map you have open, not every map you've edited. A new map you made comes with its entry in the admin menu's map list. "Export all edited maps as .zip" still does the lot.
-- On maps drawn turned (like Antietam), the spawn and capture-point icons now stay upright instead of tilting with the map.
+- Game updates no longer cost you your map edits. When War of Rights updates a map you've edited (Harpers Ferry and South Mountain changed on 11 December), the editor carries your edits onto the new version the next time it starts:
+  - Settings: the update's changes come in, and yours win where you both changed the same thing.
+  - Objects you moved, deleted or grouped are found again by model and position, even though the update renumbered them. If the update removed an object you had moved, it stays where you put it, as an object you placed.
+  - Your sculpted ground is raised or lowered on top of the update's new ground, and your painted ground stays where you painted it.
+  - A copy of your project from before is kept in Build > Backups and auto-save, and is never rotated out. A message on start says which maps were updated and lists anything to look at.
+- The editor now notices a game update and rebuilds what it shows from the new game files (maps, 3D models, in-game map pictures). The first start after this version rebuilds everything once, so expect a slower first load.
