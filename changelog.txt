@@ -1,2 +1,5 @@
-- Build and Export now show a progress bar with the step they're on (for example "In-game map pictures (7 of 16)"), so you can see how far along they are and when they're finished.
-- Building or exporting one map is faster: it no longer redraws the in-game map pictures of your other edited maps. Each map's files are rebuilt when you build that map.
+- New: Map menu > Season. Pick Summer (the game as it is), Autumn or Winter for your map.
+- Autumn: trees, bushes, corn and flowers take the game's own fall colours. Each tree gets amber, orange or gold the same way the game picks it, so the editor shows the same colours you'll see in game.
+- Winter: bare trees, winter bushes, grass, corn and wheat, snowy barns and rocks, and snow on the ground. Dirt paths, roads and river beds stay bare. The snow is the game's own snow ground.
+- The 3D game view and the 2D Satellite view both show the season you picked. Build puts it in the game. Players need the built files, as with ground painting.
+- Not changed by the season: the weather, breakable fences and stacks, and a few barns placed as interactive objects.
