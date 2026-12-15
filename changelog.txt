@@ -1,5 +1,4 @@
-- New: Map menu > Season. Pick Summer (the game as it is), Autumn or Winter for your map.
-- Autumn: trees, bushes, corn and flowers take the game's own fall colours. Each tree gets amber, orange or gold the same way the game picks it, so the editor shows the same colours you'll see in game.
-- Winter: bare trees, winter bushes, grass, corn and wheat, snowy barns and rocks, and snow on the ground. Dirt paths, roads and river beds stay bare. The snow is the game's own snow ground.
-- The 3D game view and the 2D Satellite view both show the season you picked. Build puts it in the game. Players need the built files, as with ground painting.
-- Not changed by the season: the weather, breakable fences and stacks, and a few barns placed as interactive objects.
+- Deleting a map you made can now be undone. Delete moves the map's files and edits to projects/trash instead of erasing them.
+- Undo it right away from the "Undo delete" button on the message that appears, or later from Map menu > New map > Deleted maps > Restore. The map comes back with its edits and its Install / Push setting.
+- Restore is refused if you have since made another map with the same name. Delete or rename that one first.
+- Maps deleted before this version were erased and can't be restored this way.
