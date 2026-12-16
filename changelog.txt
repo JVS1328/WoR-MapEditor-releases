@@ -1,4 +1,2 @@
-- Deleting a map you made can now be undone. Delete moves the map's files and edits to projects/trash instead of erasing them.
-- Undo it right away from the "Undo delete" button on the message that appears, or later from Map menu > New map > Deleted maps > Restore. The map comes back with its edits and its Install / Push setting.
-- Restore is refused if you have since made another map with the same name. Delete or rename that one first.
-- Maps deleted before this version were erased and can't be restored this way.
+- The download is now just WoR Map Editor.exe: put it in a folder of its own and run it. The editor's code and Python come inside the exe and unpack to your AppData on the first start of each version (a few seconds).
+- Updating from an older version clears the editor's old files out of its folder, leaving the exe, your maps (projects), the cache, build output and server logins where they were.
