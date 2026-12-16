@@ -1,2 +1,2 @@
-- The download is now just WoR Map Editor.exe: put it in a folder of its own and run it. The editor's code and Python come inside the exe and unpack to your AppData on the first start of each version (a few seconds).
-- Updating from an older version clears the editor's old files out of its folder, leaving the exe, your maps (projects), the cache, build output and server logins where they were.
+- Team: maps you made now reach your teammates. The first time a made map syncs, the whole map goes to the team repo (about 150 MB, once), and a teammate who doesn't have it gets it on their next sync.
+- Team: Build > Team > Sync all team maps (also in the Team dialog) syncs every map in the repo without opening each one. New maps from the team show up in the Map menu under Your maps.
