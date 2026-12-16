@@ -20,7 +20,8 @@ HERE = Path(__file__).resolve().parent
 SRC = HERE.parent / "WoR-MapEditor"
 REPO = "JVS1328/WoR-MapEditor-releases"
 EXE = "WoR Map Editor.exe"
-DEV_ONLY = (".gitignore", "launcher.cs", "make_app.bat", "make_runtime.py", "run_editor.bat", "docs/")  # not shipped
+DEV_ONLY = (".gitignore", "launcher.cs", "make_app.bat", "make_runtime.py", "run_editor.bat", "docs/",  # not shipped
+            "gamelink/src/", "gamelink/re/", "gamelink/tests/", "gamelink/build.bat", "gamelink/.gitignore")  # the game link ships as its DLL
 CSC = Path(os.environ.get("WINDIR", r"C:\Windows")) / "Microsoft.NET" / "Framework64" / "v4.0.30319" / "csc.exe"
 
 
