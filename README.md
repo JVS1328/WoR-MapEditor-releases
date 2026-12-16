@@ -5,10 +5,11 @@ A map editor for **War of Rights**: move spawns, capture points and boundaries, 
 ## Download
 
 1. Get `WoR-Map-Editor-vX.Y.Z.zip` from the [latest release](../../releases/latest).
-2. Unzip it anywhere and run `WoR Map Editor.exe`. Nothing is installed.
+2. It holds one file, `WoR Map Editor.exe`. Put it in a folder of its own and run it: your maps (`projects\`) and the editor's cache are kept in that folder. Nothing is installed.
 3. The exe isn't code-signed, so the first time Windows may say "Windows protected your PC": click **More info → Run anyway**.
+4. The first start of each version takes a few seconds while the exe unpacks the editor to `%LOCALAPPDATA%\WoRMapEditor`.
 
-The editor updates itself: when a new version is out it offers it on start (**Update now**), then you reopen it. Your maps in `projects\` are never touched.
+The editor updates itself: when a new version is out it offers it on start (**Update now**), then you reopen it. Your maps in `projects\` are never touched. Updating from 1.15.1 or older also clears the editor's old files out of its folder, leaving the exe and your maps.
 
 ## What's in this repo
 
@@ -19,7 +20,7 @@ The editor updates itself: when a new version is out it offers it on start (**Up
 
 ## Releasing a new version (Red)
 
-1. In `..\WoR-MapEditor` (the private source): set `VERSION` in `updater.py`, commit. Run `make_app.bat` if `launcher.cs` or the runtime changed.
+1. In `..\WoR-MapEditor` (the private source): set `VERSION` in `updater.py`, commit. Run `make_app.bat` if the runtime changed (release.py compiles `launcher.cs` into the release's exe itself).
 2. Here: write the changes in `changelog.txt`, then
 
    ```
@@ -27,4 +28,4 @@ The editor updates itself: when a new version is out it offers it on start (**Up
    python release.py 1.0.8
    ```
 
-   It builds `WoR-Map-Editor-v1.0.8.zip`, commits the changelog, and creates the GitHub release.
+   It builds `WoR-Map-Editor-v1.0.8.zip` (just the exe, with the editor inside), commits the changelog, and creates the GitHub release.
