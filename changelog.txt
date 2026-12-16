@@ -1,2 +1,6 @@
-- Fixed: building a map you made and then installing it did nothing (the message said "Installed into the game:" with nothing after it). New maps start switched off for Install / Push; installing or pushing while one is open now switches it on and tells you.
-- Install and Push now say "nothing changed" when there was nothing new to copy, instead of an empty list.
+- Roads: in Pathing > Edit, the road you pick shows its own surface, width, draw order, ground under it, shoulder and shoulder width, and changing any of them rebuilds it (one undo step). A map road you change becomes your own copy. Both the 2D map and the game view.
+- Spectator cameras: the 2D map shows which way each one faces and how high it is ("12 m up"); the panel shows and edits its height above the ground and its compass direction. The game view draws it as a camera with a view cone at its real height, and its up arrow raises or lowers it.
+- Water joins: a creek or river end drawn or edited within 6 m of other water (yours or the map's) moves onto it and runs down to that water's level; a pond or lake whose edge touches other water takes that water's level.
+- Fixed: painted cornfield showed corn only a few metres out. Stock cornfields also carry far-distance corn models; the build now adds them over cornfield you paint, and removes the map's own where you paint the corn away.
+- Fixed (likely): painted ground turning back to grass from a distance. The ground's far colour file is now stored in the map's files the way the game's own maps store it. Rebuild and reinstall to get it.
+- Fixed: a gun or camera's height set in the editor now lands exactly as set (it was added on top of the stock height).
