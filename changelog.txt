@@ -1,2 +1,2 @@
-- Team: maps you made now reach your teammates. The first time a made map syncs, the whole map goes to the team repo (about 150 MB, once), and a teammate who doesn't have it gets it on their next sync.
-- Team: Build > Team > Sync all team maps (also in the Team dialog) syncs every map in the repo without opening each one. New maps from the team show up in the Map menu under Your maps.
+- Fixed: building a map you made and then installing it did nothing (the message said "Installed into the game:" with nothing after it). New maps start switched off for Install / Push; installing or pushing while one is open now switches it on and tells you.
+- Install and Push now say "nothing changed" when there was nothing new to copy, instead of an empty list.
