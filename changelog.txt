@@ -1,3 +1,13 @@
-- In-game map frame: drag the round knob above its top handle to turn the frame (it stays square; Ctrl+Z undoes). Turned away from the map's own angle, the in-game compass won't match the picture.
-- Fixed: a custom map frame could show a cut where two different drawings met and didn't line up. A moved, turned or resized frame's picture now comes from one drawing: its own game picture if that still covers it, else one other game picture that does, else the whole picture drawn from the map.
-- In-game map pictures build much faster: each painted, sculpted or edited spot is redrawn on its own instead of one rectangle spanning all of them, and pictures no edit touches are skipped (two small paints at opposite ends of a map: 37 s to 5 s).
+Real game: edit your map inside War of Rights itself.
+- In the game view, press Real game. The editor starts War of Rights (or uses the one already open), loads your map on your own PC and lays the game under the view. You see the map exactly as the game draws it, and every edit shows in the game as you make it: sculpting and ground paint, placed and moved objects, buildings, fences and trees, guns, limbers and caissons, roads, water, deletes, undo and reset. Switching mode or area switches it in the game too.
+- F8 (or Game menu) swaps between the game and the editor, so you can use the game's own menus and server settings.
+- Build menu > Install with the game running: the game leaves the map, the files go in, and it loads the map again with them.
+- A map made with New map is offered a Build and install first, so the game can load it.
+- Only on your own PC, never on a server. A game the editor started closes with the editor; your screen settings are put back.
+
+Also:
+- Fixed: painted ground turned green from a distance on maps without that ground type (made maps from a real place, Harpers Ferry). The far colour now comes from a map that has it. Build or export again to update it; no repainting needed.
+- Fixed: a painted spot could show the wrong ground type in game, or as undefined where a spot had 15 types. Build now stores painted ground the way the game reads it.
+- Reset: tick "<area>: the map inside it" to reset only the objects, ground, roads and water within that area's outline.
+- Deleting a gun, flag or other gameplay item no longer asks first; Undo brings it back.
+- The Build button no longer sticks out past its panel.
