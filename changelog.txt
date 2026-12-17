@@ -1,5 +1,6 @@
-- Roads stacking on each other: the builder mapped some roads twice (the same stretch in both directions), so a made map could have two roads on top of each other, and joining them made a road that turned back over itself.
-  - Selecting a map road in Pathing > Edit now also takes any copies lying on top of it, and your first change removes them, leaving one road.
-  - Joining never makes a U-turn: an end only joins a road that carries on from it, not one that runs back alongside. Copies lying on the joined road are removed too.
-  - New maps from a real place no longer get the duplicate roads.
-- Roads you already joined into a U-turn: Ctrl+Z them, or delete them and join again.
+- Spawn points now keep the Time & units regiment list in step (Skirmish):
+  - Placing, duplicating or pasting a spawn bound to a regiment the area doesn't list adds that regiment to Time & units. Same when you change a spawn's Regiment.
+  - Deleting a regiment's last spawn in the area (or moving it to another regiment) removes that regiment from the list. A regiment stays while its team still has a shared "any regiment" spawn of its unit there (the artillery base, for example).
+  - A new "any regiment" spawn tells you when the area lists no regiment of its unit, so you know to pick one in Time & units.
+  - Each change is part of the same undo step: Ctrl+Z puts the list back too.
+  - Areas without a regiment list are left alone. Conquest and Contention pick their regiments at random in game, so this is Skirmish only.
