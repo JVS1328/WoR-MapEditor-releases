@@ -1,1 +1,2 @@
-- Fixed: with Show > Victory screen spot off, the game view's minimap lost the in-game map frame and your arrow.
+- Victory screen: See start, See end and Play look through the shot's zoom; leaving Victory mode (or the new Normal zoom button) now brings your normal view back instead of keeping the zoomed-in, flat-looking view. With Real game on, the game shows the shot's zoom too.
+- Fixed: leaving Victory mode in the game view could leave the next mode half set up.
