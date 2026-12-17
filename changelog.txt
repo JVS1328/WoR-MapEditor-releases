@@ -1,1 +1,1 @@
-- Show > Victory screen spot now hides the victory shots' cameras and lines too, not only the spot.
+- Fixed: with Show > Victory screen spot off, the game view's minimap lost the in-game map frame and your arrow.
