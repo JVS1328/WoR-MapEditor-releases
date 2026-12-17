@@ -1,2 +1,1 @@
-- Victory screen: See start, See end and Play look through the shot's zoom; leaving Victory mode (or the new Normal zoom button) now brings your normal view back instead of keeping the zoomed-in, flat-looking view. With Real game on, the game shows the shot's zoom too.
-- Fixed: leaving Victory mode in the game view could leave the next mode half set up.
+- Compass: a compass next to Show (bottom left of the 2D map) always points to true north. On maps whose up isn't north (Antietam, 50° off), it reads Snap to north: click it to turn the map north-up, click again for the map's own up. The game view's minimap marks N on its edge.
