@@ -1,1 +1,3 @@
-- Compass: a compass next to Show (bottom left of the 2D map) always points to true north. On maps whose up isn't north (Antietam, 50° off), it reads Snap to north: click it to turn the map north-up, click again for the map's own up. The game view's minimap marks N on its edge.
+- Roads, whole: the map stores a long road cut into short pieces (a made map's too). In Pathing > Edit, clicking any piece now selects the whole road end to end, and your first change turns it into one road.
+- Roads, joining: in Edit, drag the selected road's end onto another road's end and the two become one road (with the selected road's settings). Drop any point onto another road and it connects there, on its nearest point or its line.
+- Right-click in Pathing or Water Edit (2D map and game view): on a point, Remove this point; on the line, Add a point here; on a road's end, Join this end to the nearest road end; Delete. Double-click still adds and removes points too.
