@@ -1,3 +1,5 @@
-- Sounds: the maps' sound spots (fire, campfire and flag-flap loops) have no model, so nothing showed them. They now show as a loudspeaker with the sound's name, in the 2D map and the game view, and you can select, move and delete them like other items. Show > Sounds turns them off. A burning sound with no fire is one of these, left playing after its fire was removed: delete it.
-- New map from a real place / from a template: the template's sound spots now go with its scenery (a camp made from DrillCamp kept crackling with no campfire).
-- Roads: roads that meet end to end no longer fade out where they meet. The builder's roads (one per stretch between junctions) left a see-through band across the road at every joint in game. Build again to fix a map.
+- Roads stacking on each other: the builder mapped some roads twice (the same stretch in both directions), so a made map could have two roads on top of each other, and joining them made a road that turned back over itself.
+  - Selecting a map road in Pathing > Edit now also takes any copies lying on top of it, and your first change removes them, leaving one road.
+  - Joining never makes a U-turn: an end only joins a road that carries on from it, not one that runs back alongside. Copies lying on the joined road are removed too.
+  - New maps from a real place no longer get the duplicate roads.
+- Roads you already joined into a U-turn: Ctrl+Z them, or delete them and join again.
