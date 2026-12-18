@@ -1,3 +1,5 @@
-- The Victory screen spot (where the winners line up) now has a marker you can see and grab: a gold "V" disc with an arrow showing which way they face in the 2D map, and a gold cone on a pole in the game view. Before, only its name showed.
-  - Drag the disc to move it, Q / E to turn it. Its cinematic cameras stay where they are.
-  - The disc wins over a cinematic camera sitting on top of it, so the spot always drags.
+- Loading screen text: change what a Skirmish area's loading screen says, its date / time line and its description.
+  - Map menu > Loading screen text… (in the 2D map and the game view), or the Loading screen section of a Skirmish area's settings. Pick any Skirmish area of the map, edit, Save. "Stock text" puts the game's own back.
+  - The game finds the text by the area's name, the same on every map, so it's one setting for all your maps (like the victory lettering). Renaming an area changes which text it shows.
+  - Build / Install writes it to GameData_AreaText_mapedit.pak. Reskin mods that change the area texts win over it: with one installed, the game shows the mod's text, and the dialog says which mod.
+  - Players see your text only with your mod installed. Conquest and Contention have no text per area, so this is Skirmish only.
