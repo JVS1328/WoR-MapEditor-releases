@@ -1,10 +1,4 @@
-- Fit the land round the map (Map menu, maps you made): fixes gray patches where the land around the map pokes up through your ground.
-  - It makes the map its own land-round-the-map. The hills further out stay as your landscape object shows them now (moved, turned, scaled), and within about 1 km of the edge the land rises or falls to meet your ground. Nothing of it reaches inside the map.
-  - Every Build keeps its edge under the ground you sculpt. Run it again if you move the hills.
-- Raise or lower the whole map (Map menu): type the metres (a minus lowers). The ground goes up or down with everything on it: buildings, trees, roads, gameplay items, water (the map's own too), Level areas and the victory cameras. The land around the map stays where it is, so this changes where your map meets it. Running it again with the opposite number undoes it. The Real game view shows it after Build.
-- Sculpting near the middle of a map no longer lifts the whole land round the map with it.
-- Distant corn (the cornstalk billboards that show cornfields from afar):
-  - The game view shows them as the game does: low cornstalks right up close and out to 3 km. Before, they vanished up close and further than a few hundred metres out.
-  - Drop to ground and Align to slope keep them standing on the ground (they sank 3 m).
-  - Painted cornfield gets them on every map when you Build, including maps you made, which had none.
-  - The Real game view adds and removes them as you paint cornfield.
+- Distant corn stays inside the field you paint.
+  - Each cornstalk billboard fills a 29 m square, so painted cornfield now gets them on a fixed 16 m grid, square to the map, and only where all of that square is cornfield. They no longer land at random spots or spill over Cornfield Borders and the grass around the field.
+  - Painting something else over corn takes away every billboard that reaches it, the map's own too, so a border painted through a stock field shows.
+  - The game view shows them as you paint, exactly where Build puts them (on maps that already have some; on your made maps they show after Build). The Real game view adds and removes the same ones.
