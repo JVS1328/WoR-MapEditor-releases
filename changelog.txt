@@ -1,5 +1,10 @@
-- Loading screen text: change what a Skirmish area's loading screen says, its date / time line and its description.
-  - Map menu > Loading screen text… (in the 2D map and the game view), or the Loading screen section of a Skirmish area's settings. Pick any Skirmish area of the map, edit, Save. "Stock text" puts the game's own back.
-  - The game finds the text by the area's name, the same on every map, so it's one setting for all your maps (like the victory lettering). Renaming an area changes which text it shows.
-  - Build / Install writes it to GameData_AreaText_mapedit.pak. Reskin mods that change the area texts win over it: with one installed, the game shows the mod's text, and the dialog says which mod.
-  - Players see your text only with your mod installed. Conquest and Contention have no text per area, so this is Skirmish only.
+- Fit the land round the map (Map menu, maps you made): fixes gray patches where the land around the map pokes up through your ground.
+  - It makes the map its own land-round-the-map. The hills further out stay as your landscape object shows them now (moved, turned, scaled), and within about 1 km of the edge the land rises or falls to meet your ground. Nothing of it reaches inside the map.
+  - Every Build keeps its edge under the ground you sculpt. Run it again if you move the hills.
+- Raise or lower the whole map (Map menu): type the metres (a minus lowers). The ground goes up or down with everything on it: buildings, trees, roads, gameplay items, water (the map's own too), Level areas and the victory cameras. The land around the map stays where it is, so this changes where your map meets it. Running it again with the opposite number undoes it. The Real game view shows it after Build.
+- Sculpting near the middle of a map no longer lifts the whole land round the map with it.
+- Distant corn (the cornstalk billboards that show cornfields from afar):
+  - The game view shows them as the game does: low cornstalks right up close and out to 3 km. Before, they vanished up close and further than a few hundred metres out.
+  - Drop to ground and Align to slope keep them standing on the ground (they sank 3 m).
+  - Painted cornfield gets them on every map when you Build, including maps you made, which had none.
+  - The Real game view adds and removes them as you paint cornfield.
