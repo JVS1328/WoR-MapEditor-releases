@@ -1,4 +1,9 @@
-- Distant corn stays inside the field you paint.
-  - Each cornstalk billboard fills a 29 m square, so painted cornfield now gets them on a fixed 16 m grid, square to the map, and only where all of that square is cornfield. They no longer land at random spots or spill over Cornfield Borders and the grass around the field.
-  - Painting something else over corn takes away every billboard that reaches it, the map's own too, so a border painted through a stock field shows.
-  - The game view shows them as you paint, exactly where Build puts them (on maps that already have some; on your made maps they show after Build). The Real game view adds and removes the same ones.
+- Corn fields work like the base game's: painting cornfield places real corn billboard objects (the far corn), which you can see, select, move, turn and delete like any placed object.
+  - They go on a 16 m grid on the ground, only where the ground is cornfield and 5 m around it, as the stock fields have them.
+  - Painting something else over corn removes the billboards there, the map's own too. Undo takes the paint and the billboards back together.
+  - Build no longer adds hidden corn of its own, and the views no longer draw their own copies: what you see is what the game gets. Fields painted before this version have no billboards: repaint them.
+- Teams: sharing a made map no longer fails with "input too large". Big files go to GitHub in parts and come back whole.
+- Builds no longer fail with "leaf ... has 15 surface types, max 14" (many ground types close together): the rarest take the commonest type there.
+- Fit the land round the map shows each step and says what went wrong instead of stopping at 30% (for example when the game has the map open). If it still stops, send editor.log from the editor's folder.
+- Map menu > Refresh maps list: maps whose files were copied into the editor's out folder by hand (shared between PCs) join the list.
+- Victory cinematic: a shot's start camera is green, its end camera purple, in the 2D map and the game view.
