@@ -1,9 +1,5 @@
-- Corn fields work like the base game's: painting cornfield places real corn billboard objects (the far corn), which you can see, select, move, turn and delete like any placed object.
-  - They go on a 16 m grid on the ground, only where the ground is cornfield and 5 m around it, as the stock fields have them.
-  - Painting something else over corn removes the billboards there, the map's own too. Undo takes the paint and the billboards back together.
-  - Build no longer adds hidden corn of its own, and the views no longer draw their own copies: what you see is what the game gets. Fields painted before this version have no billboards: repaint them.
-- Teams: sharing a made map no longer fails with "input too large". Big files go to GitHub in parts and come back whole.
-- Builds no longer fail with "leaf ... has 15 surface types, max 14" (many ground types close together): the rarest take the commonest type there.
-- Fit the land round the map shows each step and says what went wrong instead of stopping at 30% (for example when the game has the map open). If it still stops, send editor.log from the editor's folder.
-- Map menu > Refresh maps list: maps whose files were copied into the editor's out folder by hand (shared between PCs) join the list.
-- Victory cinematic: a shot's start camera is green, its end camera purple, in the 2D map and the game view.
+- Rename a map you made: Map menu > Rename (or Rename in the New map dialog). Change its map name, the name players see, or both.
+  - Everything of the map is renamed with it: its files in the editor's out folder, its copy in your game folder if it's installed, your edits, sculpted ground and backups, and the admin menu's map list. Other maps and your kits that use its models follow too.
+  - Only changing the name players see is quick: just the files that show it are rewritten.
+  - War of Rights must be closed while you rename. On a server the old name stays until you stop it and Push again.
+  - Teams: the rename goes to the team repo at your next sync, and teammates' copies are renamed when they sync, so the old name doesn't come back.
